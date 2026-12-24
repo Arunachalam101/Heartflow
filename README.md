@@ -11,6 +11,7 @@
 ![Pygame](https://img.shields.io/badge/Pygame-live%20render-39d5ff?style=for-the-badge)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-AI%20silhouette-ff2d75?style=for-the-badge)
 ![Local](https://img.shields.io/badge/runs-locally-7dff6a?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/License-MIT-ffd23f?style=for-the-badge)](LICENSE)
 
 <img src="docs/demo.gif" alt="A beating heart of pink dust folds inward, then unwinds into a portrait made of hearts" width="340">
 
@@ -150,6 +151,7 @@ src/
   dashboard.py          live terminal dashboard
 config.json             settings
 test_heartflow.py       self-check
+LICENSE                 MIT
 ```
 
 ## 💡 Tips for the best portrait
@@ -165,6 +167,10 @@ One clear subject, head and shoulders, good light, face large in the frame.
 ## 🔒 Privacy
 
 Photos are processed on your PC. `input/` and `output/` are git-ignored, so your pictures are not committed.
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
 
 ---
 

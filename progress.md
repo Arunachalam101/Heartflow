@@ -13,3 +13,4 @@
 - Live Preview now shows the saved output after export (bigger panel); panel "Export video only" waits for Enter.
 - Result preview loops the saved MP4 with quarter-block rendering; O opens the video in the default player.
 - `speed` setting (default 0.6, ~25 s video); after export the animation window replays at full quality.
+- Added MIT LICENSE (holder: Arunachalam101).
