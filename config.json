@@ -1,0 +1,13 @@
+{
+  "canvas_height": 960,
+  "particle_count": 9000,
+  "tint": 0.85,
+  "mode": "vortex",
+  "fps": 60,
+  "export_fps": 30,
+  "gif_width": 360,
+  "gif_fps": 12,
+  "fullscreen": false,
+  "seed": 7,
+  "speed": 0.6
+}
